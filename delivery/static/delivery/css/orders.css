@@ -1,0 +1,94 @@
+/* =========================
+   PAGE BASE
+========================= */
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ecfeff, #f0fdf4);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    color: #1f2937;
+}
+
+/* =========================
+   SUCCESS HEADING
+========================= */
+h1 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    color: #16a34a;
+    text-align: center;
+    position: relative;
+}
+
+/* subtle success underline */
+h1::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    margin: 10px auto 0;
+    background: linear-gradient(135deg, #22c55e, #4ade80);
+    border-radius: 999px;
+}
+
+/* =========================
+   ADDRESS SECTION
+========================= */
+h2 {
+    margin-top: 35px;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+    color: #065f46;
+}
+
+/* address card */
+p {
+    max-width: 600px;
+    background: white;
+    padding: 18px 22px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+/* =========================
+   ACTION LINK (BUTTON STYLE)
+========================= */
+a {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 36px;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.95rem;
+    border-radius: 999px;
+    transition: all 0.35s ease;
+}
+
+/* hover animation */
+a:hover {
+    transform: scale(1.08);
+    box-shadow: 0 18px 40px rgba(37, 99, 235, 0.45);
+}
+
+/* =========================
+   MOBILE OPTIMIZATION
+========================= */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    p {
+        padding: 16px;
+        font-size: 0.9rem;
+    }
+}
+

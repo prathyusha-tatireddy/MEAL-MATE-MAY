@@ -1,0 +1,125 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page background */
+body {
+    min-height: 100vh;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: linear-gradient(135deg, #020617, #1e293b);
+    padding: 40px;
+    color: #e5e7eb;
+}
+
+/* Table container spacing */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.45);
+}
+
+/* Table header */
+thead {
+    background: linear-gradient(135deg, #0f766e, #14b8a6);
+    color: white;
+}
+
+thead th {
+    padding: 16px;
+    text-align: left;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
+
+/* Table rows */
+tbody tr {
+    transition: background 0.25s ease;
+}
+
+tbody tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+tbody tr:hover {
+    background: #e0f2fe;
+}
+
+/* Table cells */
+td {
+    padding: 14px 16px;
+    color: #0f172a;
+    vertical-align: middle;
+}
+
+/* Images */
+td img {
+    width: 120px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* Operations column */
+td a {
+    display: inline-block;
+    margin: 6px 0;
+    padding: 6px 14px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 20px;
+    transition: all 0.25s ease;
+}
+
+/* Update restaurant */
+td a:nth-child(1) {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+td a:nth-child(1):hover {
+    background: #93c5fd;
+}
+
+/* Delete restaurant */
+td a:nth-child(3) {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+td a:nth-child(3):hover {
+    background: #fecaca;
+}
+
+/* Update menu */
+td a:nth-child(5) {
+    background: #dcfce7;
+    color: #166534;
+}
+
+td a:nth-child(5):hover {
+    background: #86efac;
+}
+
+/* Mobile responsive */
+@media (max-width: 900px) {
+    body {
+        padding: 20px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    td img {
+        width: 90px;
+        height: 60px;
+    }
+}

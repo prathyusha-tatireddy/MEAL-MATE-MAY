@@ -1,0 +1,162 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+/* PAGE */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fdfbfb, #ebedee);
+    padding: 40px;
+    color: #222;
+}
+
+/* GREETING */
+body > text,
+body > h2,
+body > form {
+    display: block;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle at top right, #dbeafe, transparent 60%);
+    z-index: -1;
+}
+
+/* HELLO TEXT */
+body > text,
+body > h1,
+body > h2 {
+    margin-bottom: 15px;
+}
+
+body {
+    font-size: 16px;
+}
+
+body > h2 {
+    margin-top: 20px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    max-width: 1000px;
+    margin: 25px auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.12);
+}
+
+/* HEADER */
+thead {
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: white;
+}
+
+th {
+    padding: 16px;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+/* ROWS */
+td {
+    padding: 16px;
+    border-bottom: 1px solid #e5e7eb;
+    vertical-align: middle;
+}
+
+tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+/* IMAGE */
+td img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+/* TEXT */
+td:nth-child(2) {
+    font-weight: 600;
+    color: #111827;
+}
+
+td:nth-child(4) {
+    font-weight: bold;
+    color: #16a34a;
+}
+
+/* TOTAL PRICE */
+h2 {
+    text-align: right;
+    max-width: 1000px;
+    margin: 25px auto 10px;
+    font-size: 1.6rem;
+    color: #166534;
+}
+
+/* CHECKOUT FORM */
+form {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* BUTTON */
+input[type="submit"] {
+    padding: 14px 36px;
+    border-radius: 30px;
+    border: none;
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 12px 25px rgba(34, 197, 94, 0.45);
+}
+
+/* BUTTON HOVER */
+input[type="submit"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 35px rgba(34, 197, 94, 0.6);
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    body {
+        padding: 20px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    td img {
+        width: 70px;
+        height: 70px;
+    }
+
+    h2 {
+        text-align: center;
+    }
+
+    form {
+        justify-content: center;
+    }
+}

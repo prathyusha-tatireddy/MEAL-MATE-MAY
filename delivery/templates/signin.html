@@ -1,0 +1,30 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{% static 'delivery/css/signin.css' %}">
+
+    <title>Sign In</title>
+    
+
+</head>
+<body>
+
+    <h3>SIGN IN below:</h3>
+
+    <form method = "post" action = "{% url 'signin' %}">
+    {% csrf_token %}
+        <label>Username </label>
+        <input type="text" name="username">
+        <br><br>
+
+        <label>Password </label>
+        <input type="password" name="password">
+        <br><br>
+
+        <button type="submit">SIGN IN</button>
+    </form>
+
+</body>
+</html>

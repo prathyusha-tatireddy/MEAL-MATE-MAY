@@ -1,0 +1,80 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page background */
+body {
+    min-height: 100vh;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: linear-gradient(135deg, #020617, #312e81);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Form card */
+form {
+    background: rgba(255, 255, 255, 0.96);
+    padding: 45px 50px;
+    width: 430px;
+    border-radius: 18px;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.45);
+}
+
+/* Labels */
+label {
+    display: block;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 6px;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 10px;
+    border: 1px solid #c7d2fe;
+    font-size: 14px;
+    margin-bottom: 18px;
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+/* Input focus */
+input:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.25);
+}
+
+/* Submit button */
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #4f46e5, #22c55e);
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.35);
+}
+
+/* Mobile responsive */
+@media (max-width: 480px) {
+    form {
+        width: 90%;
+        padding: 35px 25px;
+    }
+}

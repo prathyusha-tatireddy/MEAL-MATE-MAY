@@ -1,0 +1,19 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Page</title>
+    <link rel="stylesheet" href="{% static 'delivery/css/admin_home.css' %}">
+</head>
+<body>
+
+<div class="admin-container">
+    <h3>Welcome to Admin HOME!</h3>
+
+    <a href="{% url 'open_add_restaurant' %}">ADD NEW RESTAURANT</a>
+    <a href="{% url 'open_show_restaurant' %}">SHOW RESTAURANTS</a>
+</div>
+
+</body>
+</html>

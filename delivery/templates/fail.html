@@ -1,0 +1,25 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+
+    <!-- CSS LINK -->
+    <link rel="stylesheet" href="{% static 'delivery/css/fail.css' %}">
+
+    <title>Sign In Failed</title>
+</head>
+<body>
+
+    <div class="fail-box">
+        <h1>❌ Sign-In Failed</h1>
+        <p>Invalid username or password.</p>
+        <p>Please try again.</p>
+
+        <a href="{% url 'open_signin' %}" class="retry-btn">Try Again</a>
+    </div>
+
+</body>
+</html>

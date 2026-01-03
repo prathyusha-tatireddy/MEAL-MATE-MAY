@@ -1,0 +1,68 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page background */
+body {
+    height: 100vh;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: radial-gradient(circle at top, #0f766e, #042f2e);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+}
+
+/* Admin card */
+.admin-container {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    padding: 50px 60px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Heading */
+.admin-container h3 {
+    font-size: 28px;
+    margin-bottom: 35px;
+    letter-spacing: 1px;
+}
+
+/* Links styled as buttons */
+.admin-container a {
+    display: block;
+    width: 260px;
+    margin: 15px auto;
+    padding: 14px 0;
+    text-decoration: none;
+    color: #0f172a;
+    background: linear-gradient(135deg, #ffffff, #d1fae5);
+    border-radius: 30px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    pointer-events: auto;
+}
+
+/* Hover effect */
+.admin-container a:hover {
+    transform: translateY(-4px);
+    background: linear-gradient(135deg, #99f6e4, #5eead4);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.35);
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    .admin-container {
+        width: 90%;
+        padding: 40px 25px;
+    }
+
+    .admin-container a {
+        width: 100%;
+    }
+}

@@ -1,0 +1,141 @@
+/* =========================
+   PAGE BASE
+========================= */
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: linear-gradient(135deg, #fff7ed, #fdf2f8);
+    padding: 30px;
+}
+
+/* Welcome text */
+h3 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    color: #1f2937;
+}
+
+/* Go to cart link */
+a[href*="show_cart"] {
+    display: inline-block;
+    margin-bottom: 25px;
+    padding: 10px 18px;
+    background: linear-gradient(135deg, #16a34a, #22c55e);
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 999px;
+    transition: all 0.3s ease;
+}
+
+a[href*="show_cart"]:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(34, 197, 94, 0.4);
+}
+
+/* =========================
+   TABLE LAYOUT
+========================= */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 18px;
+}
+
+/* remove default borders */
+table, th, td {
+    border: none;
+}
+
+/* =========================
+   TABLE HEADER
+========================= */
+thead th {
+    text-align: left;
+    padding: 12px 16px;
+    font-size: 0.85rem;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+/* =========================
+   FOOD ITEM ROW (CARD)
+========================= */
+tbody tr {
+    background: #ffffff;
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.08);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+tbody tr:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 38px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   TABLE DATA
+========================= */
+td {
+    padding: 16px;
+    vertical-align: middle;
+    font-size: 0.95rem;
+    color: #374151;
+}
+
+/* rounded row corners */
+tbody tr td:first-child {
+    border-radius: 16px 0 0 16px;
+    font-weight: 600;
+    color: #dc2626;
+}
+
+tbody tr td:last-child {
+    border-radius: 0 16px 16px 0;
+}
+
+/* =========================
+   ITEM IMAGE
+========================= */
+td img {
+    width: 140px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+}
+
+/* =========================
+   PRICE STYLE
+========================= */
+td:nth-child(4) {
+    font-weight: bold;
+    color: #16a34a;
+}
+
+/* =========================
+   VEG / NON-VEG
+========================= */
+td:nth-child(5) {
+    font-weight: 600;
+    color: #15803d;
+}
+
+/* =========================
+   ADD TO CART BUTTON
+========================= */
+td a[href*="add_to_cart"] {
+    display: inline-block;
+    padding: 10px 18px;
+    background: linear-gradient(135deg, #ff6f00, #ff8f00);
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.85rem;
+    border-radius: 999px;
+    transition: all 0.3s ease;
+}
+
+td a[href*="add_to_cart"]:hover {
+    transform: scale(1.08);
+    box-shadow: 0 12px 24px rgba(255, 143, 0, 0.45);
+}

@@ -1,0 +1,116 @@
+/* =========================
+   PAGE BASE
+========================= */
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: linear-gradient(120deg, #fdfbfb, #ebedee);
+    padding: 30px;
+}
+
+/* Welcome text */
+h3 {
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    color: #2c3e50;
+}
+
+/* =========================
+   TABLE RESET
+========================= */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 16px;   /* space between rows */
+}
+
+/* remove default border */
+table, th, td {
+    border: none;
+}
+
+/* =========================
+   TABLE HEADER
+========================= */
+thead th {
+    text-align: left;
+    padding: 12px 14px;
+    font-size: 0.9rem;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* =========================
+   TABLE ROW (CARD STYLE)
+========================= */
+tbody tr {
+    background: #ffffff;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+/* hover effect */
+tbody tr:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   TABLE DATA
+========================= */
+td {
+    padding: 16px;
+    vertical-align: middle;
+    font-size: 0.95rem;
+    color: #374151;
+}
+
+/* rounded corners for row */
+tbody tr td:first-child {
+    border-radius: 14px 0 0 14px;
+    font-weight: 600;
+    color: #ff6f00;
+}
+
+tbody tr td:last-child {
+    border-radius: 0 14px 14px 0;
+}
+
+/* =========================
+   RESTAURANT IMAGE
+========================= */
+td img {
+    width: 140px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   RATING STYLE
+========================= */
+td:nth-child(4) {
+    font-weight: bold;
+    color: #16a34a;
+}
+
+/* =========================
+   VIEW MENU BUTTON
+========================= */
+td a {
+    display: inline-block;
+    padding: 10px 18px;
+    background: linear-gradient(135deg, #ff9800, #ff6f00);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+}
+
+td a:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(255, 111, 0, 0.45);
+}

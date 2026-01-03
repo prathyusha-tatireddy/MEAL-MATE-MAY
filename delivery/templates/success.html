@@ -1,0 +1,20 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS LINK -->
+    <link rel="stylesheet" href="{% static 'delivery/css/base.css' %}">
+
+    <title>Success</title>
+</head>
+<body>
+
+    <h1>Welcome, {{ user.username }}!</h1>
+    <p>You have successfully signed in.</p>
+
+</body>
+</html>

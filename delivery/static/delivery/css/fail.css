@@ -1,0 +1,81 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+/* BACKGROUND */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #2c0000, #8b0000, #ff4d4d);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ERROR CARD */
+.fail-box {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px 45px;
+    border-radius: 14px;
+    width: 90%;
+    max-width: 420px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+    animation: shake 0.6s ease;
+}
+
+/* HEADING */
+.fail-box h1 {
+    color: #b00020;
+    font-size: 2.3rem;
+    margin-bottom: 10px;
+}
+
+/* MESSAGE */
+.fail-box p {
+    color: #333;
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+/* BUTTON */
+.retry-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 28px;
+    background: linear-gradient(135deg, #b00020, #ff5252);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.retry-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(176, 0, 32, 0.4);
+}
+
+/* SHAKE ANIMATION */
+@keyframes shake {
+    0% { transform: translateX(0); }
+    20% { transform: translateX(-6px); }
+    40% { transform: translateX(6px); }
+    60% { transform: translateX(-4px); }
+    80% { transform: translateX(4px); }
+    100% { transform: translateX(0); }
+}
+
+/* RESPONSIVE */
+@media (max-width: 500px) {
+    .fail-box {
+        padding: 30px;
+    }
+
+    .fail-box h1 {
+        font-size: 1.8rem;
+    }
+}
